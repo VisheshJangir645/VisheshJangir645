@@ -1,6 +1,6 @@
 ### hey, I'm Vishesh
 
-BTech student, 3rd year starting soon. I like building random full-stack and AI stuff to see if I can get it working, and I'm trying to get into open source now too.
+BTech student, currently in 3rd year. I like building random full-stack and AI stuff to see if I can get it working, and I'm trying to get into open source now too.
 
 **what I've been messing with:**
 - [Chronomind](https://github.com/VisheshJangir645/Chronomind) — React/Vite frontend + Python backend, visualizes historical events, has some AI clustering in there
