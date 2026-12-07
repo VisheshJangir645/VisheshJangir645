@@ -5,7 +5,7 @@ BTech student, currently in 3rd year. I like building random full-stack and AI s
 **what I've been messing with:**
 - [Chronomind](https://github.com/VisheshJangir645/Chronomind) — React/Vite frontend + Python backend, visualizes historical events, has some AI clustering in there
 - [Aegis](https://github.com/VisheshJangir645/Aegis) — an auth framework with OS-level integrations + threat monitoring, still a work in progress
-- [assistant](https://github.com/VisheshJangir645/assistant) — a local-first AI coding assistant, Electron + React desktop app, also has a VS Code extension and a Streamlit UI
+- [FORGE](https://github.com/VisheshJangir645/FORGE) — a local-first, multi-provider AI coding workspace (Tauri v2 + TanStack Start + React 19 desktop/web app, MCP host, VS Code extension, and Streamlit UI)
 
 Did the JPMC Forage program too, that's the `forage-midas` repo.
 
